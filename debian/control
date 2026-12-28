@@ -1,0 +1,18 @@
+Source: pie-firmware-qca6390
+Section: kernel
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.0), pietoolchain-sdk (>= 0.2.0)
+Standards-Version: 4.7.3
+Homepage: https://github.com/blueberrypieos/pie-firmware-qca6390
+Vcs-Git: https://github.com/blueberrypieos/pie-firmware-qca6390.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/pie-firmware-qca6390
+Rules-Requires-Root: no
+
+Package: pie-firmware-qca6390
+Architecture: darwin-arm64
+Description: QCA6390 WiFi firmware for qwx
+ The firmware and board data that PIEqwx.kext loads into the QCA6390 WiFi
+ chip, in /usr/share/firmware/ath11k/QCA6390/hw2.0. They come from
+ linux-firmware. The firmware is non-free: its licence allows
+ redistribution unmodified, for use with the maker's chips.

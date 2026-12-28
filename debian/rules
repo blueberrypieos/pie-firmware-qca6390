@@ -1,0 +1,14 @@
+#!/usr/bin/make -f
+# SPDX-License-Identifier: BSD-2-Clause
+# Copyright (c) 2026 The Blueberry Pie OS Authors
+
+include /usr/share/pietoolchain/rules.mk
+
+FW := ath11k/QCA6390/hw2.0
+
+install:
+	install -d $(ROOT)/usr/share/firmware/$(FW)
+	install -m 644 $(FW)/amss.bin $(FW)/m3.bin $(FW)/board-2.bin $(ROOT)/usr/share/firmware/$(FW)
+	install -D -m 644 $(FW)/Notice.txt $(ROOT)/usr/share/doc/$(PIE_PACKAGE)/Notice.txt
+
+.PHONY: install

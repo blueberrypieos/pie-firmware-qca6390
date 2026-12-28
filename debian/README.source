@@ -1,0 +1,21 @@
+pie-firmware-qca6390
+--------------------
+
+PIEqwx.kext loads only the amss.bin, m3.bin and board-2.bin whose sizes and
+SHA-256 it carries. A new version of any of them therefore needs a
+piewifi-qwx that carries the new values. piewifi-qwx depends on the range of
+versions of this package that have the files it knows.
+
+Notice.txt has the notices of the software inside the firmware. The package
+installs it beside the copyright file. Where it offers the GPL version 2 or the
+BSD licence, the BSD licence is used. debian/copyright has a text of each licence,
+the Apache License 2.0 too, which Notice.txt names only by its address. Where
+notices under one licence differ in their wording, Notice.txt has them all.
+
+The notices of hostap's files point to a README and a COPYING that are not
+there. The BSD licence of that project is in debian/copyright as
+BSD-3-Clause-hostap, from the README of hostap 2.6.
+
+The source package keeps the firmware, its notices and its licence.
+linux-firmware's WHENCE is in the upstream import on main, but not in the
+source package: it has no licence of its own.

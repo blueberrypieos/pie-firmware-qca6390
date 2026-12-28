@@ -1,0 +1,6 @@
+pie-firmware-qca6390 (20261019+ds1-1) blueberry-pie-os; urgency=medium
+
+  * The QCA6390's WiFi firmware, from linux-firmware 20261019.
+  * The source package keeps only the files the build reads, and the licence.
+
+ -- Maxwell <maxwell@blueberrypieos.com>  Mon, 28 Dec 2026 07:11:01 +0000
